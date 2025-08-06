@@ -1,0 +1,5 @@
+* 2022 - Presidential PhD Fellowship, The Hong Kong Polytechnic University (Ph.D.)
+* 2019 - TAL Outstanding Graduate Scholarship, Sichuan University (Undergraduate)
+* 2019 - Outstanding Graduate Award, Sichuan Province (Undergraduate)
+* 2018 - China Finals First Prize, Global Top 15 – Microsoft Imagine Cup (Undergraduate)
+* 2018 - National Scholarship, China (Undergraduate)
